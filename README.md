@@ -1,5 +1,9 @@
 # settle
 
+Money apps must never lose track of a cent or count it twice — one bug and the books don't add up.
+Handles money carefully, with totals forced to agree.
+Every payment is recorded as a matching pair, then the whole ledger is re-added from zero to prove it balances — 21 automated tests attack that math, all pass.
+
 A small payment platform in Go + PostgreSQL, built on a proper
 **double-entry ledger**. It opens accounts, takes deposits, and moves
 money between accounts — every movement an atomic, balanced, idempotent
